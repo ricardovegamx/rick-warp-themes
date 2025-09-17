@@ -1,0 +1,25 @@
+---
+name: "Cyberpunk 2077"
+details: darker
+accent: "#ff2592"
+background: "#030d22"
+foreground: "#ffffff"
+terminal_colors:
+  normal:
+    black: "#030d22"
+    red: "#ff2e97"
+    green: "#0ef3ff"
+    yellow: "#ffd400"
+    blue: "#40a9ff"
+    magenta: "#ff1bf0"
+    cyan: "#0ef3ff"
+    white: "#ffffff"
+  bright:
+    black: "#003496"
+    red: "#ff2cf1"
+    green: "#39c0ff"
+    yellow: "#ffd400"
+    blue: "#47a1fa"
+    magenta: "#fa0dea"
+    cyan: "#39c0ff"
+    white: "#ffffff"
